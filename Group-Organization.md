@@ -9,7 +9,7 @@
 ## Team Members
  [Keerthi Muli](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Keerthi-Muli)
 
- Rasagna Reddy Banda
+ [Rasagna Reddy Banda](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Rasagna-Reddy-Banda)
 
  Jaya Kumar Saga
 
