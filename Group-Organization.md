@@ -11,6 +11,6 @@
 
  [Rasagna Reddy Banda](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Rasagna-Reddy-Banda)
 
- Jaya Kumar Saga
+ [Jaya Kumar Saga](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Jaya-Kumar-Saga)
 
  Shivaram Kothapally
