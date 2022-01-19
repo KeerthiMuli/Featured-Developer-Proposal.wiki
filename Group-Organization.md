@@ -13,4 +13,4 @@
 
  [Jaya Kumar Saga](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Jaya-Kumar-Saga)
 
- [Shivaram Kothapally] (https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Shiva-Ram-Kothapally)
+ [Shivaram Kothapally](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Shiva-Ram-Kothapally)
