@@ -1,5 +1,13 @@
 👋 Hi, I’m @Keerthi Muli
 
+## Monday, January 24, 2022 ##
+- Milestones were created and updated successfully, and team members were assigned stories. 
+
+  [Link To Milestone Tasks Completed](https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main)
+- For the first screen, I worked on api functionality..
+
+   [Link To Api Tasks Completed](https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main)
+
 ## Friday, January 21, 2022 ##
 
 The project's wiki page have been created. Personal Wiki and Work Log have been set up.
@@ -7,6 +15,8 @@ The project's wiki page have been created. Personal Wiki and Work Log have been 
 ## Thursday, January 20, 2022 ##
 
 The current progress of the project was discussed, as well as relevant artifacts are figured out from two GDP1 applications. A group repository have been setup with all of the essential prerequisites.
+
+[Link To Repository Prerequisite Tasks Completed](https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main)
 
 
 
