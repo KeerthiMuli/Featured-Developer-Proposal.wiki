@@ -1,5 +1,8 @@
 👋 Hi, I’m @Rasagna Reddy Banda
 
+# Monday, 24th January 2022
+Created issues in Testing milestone 
+
 # Friday, 21st January 2022
 Created the wiki page, added the status, went through the previous project that I have worked on GDP1  
 
