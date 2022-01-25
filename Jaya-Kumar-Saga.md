@@ -7,7 +7,7 @@
    - Group discussion to identify the reusable artifacts from GDP1 applications.
 
 ## Friday, January 14, 2022
-   - Read about Auth0.
+   - Read about Auth0 and understood how to implement it in application
 
 
 
