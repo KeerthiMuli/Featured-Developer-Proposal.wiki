@@ -4,6 +4,10 @@
 - Milestones were created and updated successfully, and team members were assigned stories. 
 
   [Link To Milestone Tasks Completed](https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main)
+
+  [Link to Milestones](https://github.com/KeerthiMuli/Featured-Developer-Proposal/milestones)
+
+  [Link to Stories](https://github.com/KeerthiMuli/Featured-Developer-Proposal/projects/1)
 - For the first screen, I worked on api functionality..
 
    [Link To Api Tasks Completed](https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main)
