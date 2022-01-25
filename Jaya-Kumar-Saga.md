@@ -1,8 +1,13 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
-## Friday, January 14, 2022
-   - Read about Auth0.
+## Monday, January 24, 2022
+   - Integrated Spring boot Api's to Vue and tested
 
 ## Thursday, January 20, 2022 
    - Group discussion to identify the reusable artifacts from GDP1 applications.
+
+## Friday, January 14, 2022
+   - Read about Auth0.
+
+
 
