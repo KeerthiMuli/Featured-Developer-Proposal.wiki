@@ -1,5 +1,8 @@
 👋 Hi, I’m @Keerthi Muli
 
+## Wednesday, January 26, 2022 ##
+Created an Node.js app, deployed the app to heroku and configured Auth 0.
+
 ## Monday, January 24, 2022 ##
 - Milestones were created and updated successfully, and team members were assigned stories. 
 
