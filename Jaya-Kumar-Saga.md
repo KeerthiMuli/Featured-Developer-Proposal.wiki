@@ -1,5 +1,11 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Friday, January 28, 2022
+   - Continued working on fixing the deployment issues for Auth0 app
+
+## Wednesday, January 26, 2022
+   - Cloned a node app from git repo for auth0, created Auth0 account, and configured an app. Deployed the app to heroku
+
 ## Monday, January 24, 2022
    - Integrated Spring boot Api's to Vue and tested
 
