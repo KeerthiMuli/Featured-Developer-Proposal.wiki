@@ -2,6 +2,7 @@
 
 ## Friday, January 28, 2022
    - Continued working on fixing the deployment issues for Auth0 app
+   - Fixed favicon issue.
 
 ## Wednesday, January 26, 2022
    - Cloned a node app from git repo for auth0, created Auth0 account, and configured an app. Deployed the app to heroku
