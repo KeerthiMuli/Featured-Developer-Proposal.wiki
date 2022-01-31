@@ -1,5 +1,9 @@
 👋 Hi, I’m @Keerthi Muli
 
+## Friday, January 28, 2022 ##
+- Set auth0 config vars and cofigured social connections. 
+- Kept working on the screen issue, which we redirect to once you've logged in with GitHUb.
+
 ## Wednesday, January 26, 2022 ##
 Created an Node.js app, deployed the app to heroku and configured Auth 0.
 
