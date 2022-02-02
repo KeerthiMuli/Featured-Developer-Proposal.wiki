@@ -1,5 +1,11 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Tuesday, February 02, 2022
+   - Fixed all issues with Auth0 app and test success.
+
+## Monday, January 31, 2022
+   - Debugging the Auth0 app to fix login issues.
+
 ## Friday, January 28, 2022
    - Continued working on fixing the deployment issues for Auth0 app
    - Fixed favicon issue.
