@@ -1,5 +1,9 @@
 👋 Hi, I’m @Keerthi Muli
 
+## Monday, January 31, 2022 ##
+- Assisted other developers with auth0 difficulties.
+- Worked on the Springboot chronic expressions
+
 ## Friday, January 28, 2022 ##
 - Set auth0 config vars and cofigured social connections. 
 - Kept working on the screen issue, which we redirect to once you've logged in with GitHUb.
