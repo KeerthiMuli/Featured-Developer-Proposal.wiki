@@ -1,5 +1,8 @@
 👋 Hi, I’m @Keerthi Muli
 
+## Wednesday, February 2, 2022 ##
+Worked on developers images data in the backend and its reference links
+
 ## Monday, January 31, 2022 ##
 - Assisted other developers with auth0 difficulties.
 - Worked on the Springboot chronic expressions
@@ -20,7 +23,7 @@ Created an Node.js app, deployed the app to heroku and configured Auth 0.
 
 The project's wiki page have been created. Personal Wiki and Work Log have been set up.
 
-## Thursday, January 20, 2022 ##
+## Wednesday, January 19, 2022 ##
 
 The current progress of the project was discussed, as well as relevant artifacts are figured out from two GDP1 applications. A group repository have been setup with all of the essential prerequisites.
 
