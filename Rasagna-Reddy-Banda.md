@@ -1,4 +1,19 @@
 👋 Hi, I’m @Rasagna Reddy Banda
+# Wednessday, 2nd January 2022
+Tried to resolve the login issue in Auth0 with the help of a friend
+Successfully logged in to the app and was able to log out without any issues
+
+# Monday, 30th January 2022
+Worked on the frontend part of the Featured developer app as there was some issue that API is not displaying
+Tried to log in to the Auth0 app, tried to resolve the login issue
+
+# Friday, 27th January 2022
+Deployed the app in Heroku
+Logged in to Auth0 and made required changes for Auth0 to work
+
+# Wednessday, 25th January 2022
+Forked the Auth0 repository and made changes to the code
+Created app in Heroku and made required changes
 
 # Monday, 24th January 2022
 Tested the opening page and added issues to testing milestone
@@ -7,5 +22,5 @@ Tested the opening page and added issues to testing milestone
 Created the wiki page, added the status, went through the previous project that I have worked on GDP1  
 
 # Thursday, 20th January 2022
-Discussed the status of the project and planned how to do some group artifacts by combining both the applications from GDP1 and figured out useful group artifacts
+Discussed the status of the project and planned how to do some group artifacts by combining both the applications from GDP1 and figuring out useful group artifacts
 
