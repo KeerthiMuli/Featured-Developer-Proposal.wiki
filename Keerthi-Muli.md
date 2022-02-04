@@ -1,5 +1,10 @@
 👋 Hi, I’m @Keerthi Muli
 
+## Friday, February 4, 2022 ##
+
+- Worked on websecurityconfigureradapter bugs and a heroku app crash issue.
+- Configured swagger in springboot, and generated swagger documentation for apis.
+
 ## Wednesday, February 2, 2022 ##
 Worked on developers images data in the backend and its reference links
 
