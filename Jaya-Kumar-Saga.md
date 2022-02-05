@@ -1,7 +1,11 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Friday, February 04, 2022
+   - Worked on java doc, code coverage report and hosted on Github pages
+
 ## Tuesday, February 02, 2022
    - Fixed all issues with Auth0 app and test success.
+   - worked on formating issues on UI
 
 ## Monday, January 31, 2022
    - Debugging the Auth0 app to fix login issues.
@@ -11,7 +15,7 @@
    - Fixed favicon issue.
 
 ## Wednesday, January 26, 2022
-   - Cloned a node app from git repo for auth0, created Auth0 account, and configured an app. Deployed the app to heroku
+   - Cloned a node app from git repo for auth0, created Auth0 account, and configured an app. Deployed the app to Heroku
 
 ## Monday, January 24, 2022
    - Integrated Spring boot Api's to Vue and tested
