@@ -1,5 +1,14 @@
 👋 Hi, I’m @Shiva Ram Kothapally
 
+## Monday, January 31, 2022 ##
+I worked on Auth0 but I am getting login issues I have taken the help of other developers to get out of it.
+
+## Friday, January 28,2022 ##
+with the account opening in Auth0, I have created an application  named regular web application with node.js and configured Auth0vars and social connections
+
+## Wednesday, January 26, 2022 ##
+I just read about what Auth0 does. and I created an account on it and also opened a Heroku account
+
 ## Friday, January 21, 2022 ##
 
 I just researched CI/CD(continuous integration or continuous deployment). and also saw some stuff about the python language because I am learning about it.
