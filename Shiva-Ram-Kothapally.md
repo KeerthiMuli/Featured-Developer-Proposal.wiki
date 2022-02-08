@@ -1,7 +1,10 @@
 👋 Hi, I’m @Shiva Ram Kothapally
 
+## Monday, February 7th,2022 ##
+Create new Vue component for adding new developer information
 
-## Wednesday, February 4th,2022 ##
+
+## Friday, February 4th,2022 ##
 successfully completed Auth0 and  I have cleared all my doubts on Auth0 and Heroku deployment
 
 
