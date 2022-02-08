@@ -1,5 +1,10 @@
 👋 Hi, I’m @Shiva Ram Kothapally
 
+
+## Wednesday, February 4th,2022 ##
+successfully completed Auth0 and  I have cleared all my doubts on Auth0 and Heroku deployment
+
+
 ## Monday, January 31, 2022 ##
 I worked on Auth0 but I am getting login issues I have taken the help of other developers to get out of it.
 
