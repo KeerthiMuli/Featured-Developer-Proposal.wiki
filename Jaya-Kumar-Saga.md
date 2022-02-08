@@ -3,7 +3,7 @@
 ## Friday, February 04, 2022
    - Worked on java doc, code coverage report and hosted on Github pages
 
-## Tuesday, February 02, 2022
+## Tuesday, February 01, 2022
    - Fixed all issues with Auth0 app and test success.
    - worked on formating issues on UI
 
