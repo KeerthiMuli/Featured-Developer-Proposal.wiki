@@ -6,6 +6,9 @@ https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 
+## Monday, February 7, 2022 ##
+Worked on customization of open api config for swagger in springboot
+
 ## Friday, February 4, 2022 ##
 
 - Worked on websecurityconfigureradapter bugs and a heroku app crash issue.
