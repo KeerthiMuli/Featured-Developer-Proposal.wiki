@@ -1,5 +1,13 @@
 👋 Hi, I’m @Rasagna Reddy Banda
-# Wednessday, 2nd January 2022
+
+
+#Monday, 7th February 2022
+Added Mockup images to proposal repo, tried to debug developer list page to not show blank screen
+
+# Friday, 4th February 2022
+Worked on test coverage report.
+
+# Wednessday, 2nd February 2022
 Tried to resolve the login issue in Auth0 with the help of a friend
 Successfully logged in to the app and was able to log out without any issues
 
