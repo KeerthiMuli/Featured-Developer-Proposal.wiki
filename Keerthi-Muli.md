@@ -6,6 +6,12 @@ https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 
+## Wednesday, February 9, 2022 ##
+Continued working on java springboot auth0 implementation.
+
+## Monday, February 7, 2022 ##
+Started working on java springboot auth0 implementation.
+
 ## Sunday, February 6, 2022 ##
 Worked on customization of open api config for swagger in springboot
 
