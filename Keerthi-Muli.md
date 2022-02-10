@@ -6,6 +6,9 @@ https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 
+## Thursday, February 10, 2022 ##
+Worked on Thymleaf concepts for Implementing Auth0.
+
 ## Wednesday, February 9, 2022 ##
 Continued working on java springboot auth0 implementation.
 
