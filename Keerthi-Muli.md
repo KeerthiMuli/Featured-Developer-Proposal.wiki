@@ -6,6 +6,9 @@ https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 
+## Friday, February 11, 2022 ##
+Worked on heroku deployment issues of auth 0.
+
 ## Thursday, February 10, 2022 ##
 Worked on Thymleaf concepts for Implementing Auth0.
 
