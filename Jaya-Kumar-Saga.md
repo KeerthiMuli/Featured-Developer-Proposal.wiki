@@ -1,5 +1,15 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+
+## Friday, February 11, 2022
+   - Implementing auth0 in Spring app, and bug fixes
+
+## Wednesday, February 09, 2022
+   - Testing API's from UI 
+
+## Monday, February 07, 2022
+   - Fixes to formating issues on UI
+
 ## Friday, February 04, 2022
    - Worked on java doc, code coverage report and hosted on Github pages
 
