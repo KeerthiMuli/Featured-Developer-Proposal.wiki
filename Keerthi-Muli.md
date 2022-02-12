@@ -9,6 +9,8 @@ https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 ## Friday, February 11, 2022 ##
 Worked on heroku deployment issues of auth 0.
 
+Error: "parameter 0 of constructor in com.nwmsufeatureddevelopersthreeb.featureddevelopersthreeb.LogOut required a bean of type 'org.springframework.security.oauth2.client.registration.ClientRegistrationRepository' that could not be found."
+
 ## Thursday, February 10, 2022 ##
 Worked on Thymleaf concepts for Implementing Auth0.
 
