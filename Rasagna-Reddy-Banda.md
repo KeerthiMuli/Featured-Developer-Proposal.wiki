@@ -1,8 +1,12 @@
 👋 Hi, I’m @Rasagna Reddy Banda
+# Saturday, 12th February 2020
+Tested whether the AUth0 app is working for our app or not
 
+# Wednessday, 9th February 2022
+Checked all the links in the footer and changed the links according to their repos
 
-#Monday, 7th February 2022
-Added Mockup images to proposal repo, tried to debug developer list page to not show blank screen
+# Monday, 7th February 2022
+Added Mockup images to proposal repo, tried to debug developer list page to not show a blank screen
 
 # Friday, 4th February 2022
 Worked on test coverage report.
