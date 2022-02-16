@@ -1,7 +1,16 @@
 👋 Hi, I’m @Shiva Ram Kothapally
+## Wednesday, February 16th,2022 ##
+ started working on the Edit developer functionality.
+ and also started to work static security tools for the milestone
+
+
+## Friday, February 11th, 2022 ##
+
+## Wednesday , February9th,2022 ##
+Formatting cards view on the list all developers page
 
 ## Monday, February 7th,2022 ##
-Create new Vue component for adding new developer information
+Create a new Vue component for adding new developer information
 
 
 ## Friday, February 4th,2022 ##
