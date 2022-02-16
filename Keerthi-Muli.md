@@ -6,6 +6,9 @@ https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 
+## Monday, February 12, 2022 ##
+Started working on GitHub Actions using Java with Maven
+
 ## Friday, February 11, 2022 ##
 Worked on heroku deployment issues of auth 0.
 
