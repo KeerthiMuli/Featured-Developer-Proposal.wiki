@@ -1,5 +1,7 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Monday, February 14, 2022
+   - Research on Codacy and testing it for project stack.
 
 ## Friday, February 11, 2022
    - Implementing auth0 in Spring app, and bug fixes
