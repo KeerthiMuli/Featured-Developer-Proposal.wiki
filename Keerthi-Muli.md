@@ -6,7 +6,12 @@ https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 
-## Monday, February 12, 2022 ##
+## Tuesday, February 15,2022 ##
+Fixed the maven issue.
+
+Error: "Failed To Execute Goal Org.Apache.Maven.Plugins:maven-Surefire-Plugin:2.12.4:Test (Default-Test) On Project XYZ: There Are Test Failures.” when java with maven on githubactions".
+
+## Monday, February 14, 2022 ##
 Started working on GitHub Actions using Java with Maven
 
 ## Friday, February 11, 2022 ##
