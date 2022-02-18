@@ -6,13 +6,30 @@ https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 
+
+## Thursday, February 17,2022 ##
+Worked on Github actions for
+
+1. Plan to auto-generate a test coverage report
+
+2. Plan to automatically perform behavioral (e.g. Selenium tests) 
+
+## Wednesday, February 16,2022 ##
+Worked on Github actions for 
+
+1. Automatically format before commit
+
+2. Automatically install fresh dependencies
+
+3. Automatically run and verify passing unit tests.
+
 ## Tuesday, February 15,2022 ##
 Fixed the maven issue.
 
 Error: "Failed To Execute Goal Org.Apache.Maven.Plugins:maven-Surefire-Plugin:2.12.4:Test (Default-Test) On Project XYZ: There Are Test Failures.” when java with maven on githubactions".
 
 ## Monday, February 14, 2022 ##
-Started working on GitHub Actions using Java with Maven
+Started working on GitHub Actions setup using Java with Maven
 
 ## Friday, February 11, 2022 ##
 Worked on heroku deployment issues of auth 0.
