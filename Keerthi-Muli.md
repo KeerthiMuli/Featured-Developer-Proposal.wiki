@@ -6,7 +6,11 @@ https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 
+## Friday, February 18,2022 ##
+Worked on Github actions for
+1. Automatically lint before commit
 
+2. Consider automatically adding a semantic release increment each time there is new code
 ## Thursday, February 17,2022 ##
 Worked on Github actions for
 
