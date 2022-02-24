@@ -1,5 +1,17 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Wednesday, February 23, 2022
+   - Working on auth0 implementation in Vue
+
+## Monday, February 21, 2022
+   - Working on auth0 implementation in Vue
+
+## Friday, February 18, 2022
+   - Working on Jest for testing frontend.
+
+## Wednesday, February 16, 2022
+   - Research on Synk and test it for project stack.
+
 ## Monday, February 14, 2022
    - Research on Codacy and testing it for project stack.
 
