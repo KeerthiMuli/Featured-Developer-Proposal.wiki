@@ -1,5 +1,8 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Friday, February 25, 2022
+   - Fix on auth0 issues in Vue
+
 ## Wednesday, February 23, 2022
    - Working on auth0 implementation in Vue
 
