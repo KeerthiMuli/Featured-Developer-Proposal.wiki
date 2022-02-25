@@ -5,7 +5,8 @@
 https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
-
+## Monday, February 21,2022 ##
+Reworked on Heroku deployment pipelines
 ## Friday, February 18,2022 ##
 Worked on Github actions for
 1. Automatically lint before commit
