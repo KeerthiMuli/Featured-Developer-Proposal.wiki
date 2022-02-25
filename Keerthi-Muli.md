@@ -5,6 +5,8 @@
 https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
+## Thursday, February 24,2022 ##
+Started working on unit test cases for backend
 ## Monday, February 21,2022 ##
 Reworked on Heroku deployment pipelines
 ## Friday, February 18,2022 ##
