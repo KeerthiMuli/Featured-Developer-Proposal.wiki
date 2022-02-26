@@ -5,6 +5,9 @@
 https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
+## Friday, February 25,2022 ##
+- written unit test cases for backend
+- reworked on GitHub actions to automatically run unit tests
 ## Thursday, February 24,2022 ##
 Started working on unit test cases for backend
 ## Monday, February 21,2022 ##
