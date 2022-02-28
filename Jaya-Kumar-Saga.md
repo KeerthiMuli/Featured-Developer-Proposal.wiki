@@ -1,5 +1,9 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Monday, February 28, 2022
+   - Codacy setup for backend
+   - Adding links to footer of app
+
 ## Friday, February 25, 2022
    - Fix on auth0 issues in Vue
 
