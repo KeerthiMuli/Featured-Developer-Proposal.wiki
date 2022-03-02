@@ -1,5 +1,26 @@
 👋 Hi, I’m @Rasagna Reddy Banda
-# Saturday, 12th February 2020
+# Monday 28th February 2022
+Worked on testing scripts for Home page 
+
+# Friday 25th February 2022
+Worked on initial testing  for frontend and added test scripts for footer and header
+
+# Tuesday 23rd February 2022
+Started working on initial testing for milestone 
+
+# Monday 21st February 2022
+Added links to the footer 
+
+# Friday, 18th February 2022
+Worked on google analytics for milestone
+
+# Wednesday, 16th February 2022
+Started working on google analytics setup
+
+# Monday, 14th February 2022
+Started working on home page and checked footer links
+
+# Saturday, 12th February 2022
 Tested whether the AUth0 app is working for our app or not
 
 # Wednessday, 9th February 2022
