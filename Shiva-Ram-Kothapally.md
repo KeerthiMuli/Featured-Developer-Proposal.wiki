@@ -1,12 +1,33 @@
 👋 Hi, I’m @Shiva Ram Kothapally
+##Monday, February 28th ,2022 ##
+
+
+##Friday, February 25th,2022 ##
+added edit developer page to the vue. which used to edit the developer information.
+
+## Wednesday, February 23rd,2022 ##
+
+
+
+
+## Monday, February 21st,2022 ##
+working on the implementation of Auth0 in frontend vue
+
+
+
+## Friday , February 18th,2022 ##
+used google analytics tools for project analysis
+participated in peer reviews and got to know about sonar about information how it provides templates,a custom dashboard.
+
 ## Wednesday, February 16th,2022 ##
  started working on the Edit developer functionality.
  and also started to work static security tools for the milestone
 
 
 ## Friday, February 11th, 2022 ##
+checked Auth0 connections and also started for the edit developer page 
 
-## Wednesday , February9th,2022 ##
+## Wednesday, February 9th,2022 ##
 Formatting cards view on the list all developers page
 
 ## Monday, February 7th,2022 ##
