@@ -3,6 +3,7 @@
 
 
 ##Friday, February 25th,2022 ##
+
 added edit developer page to the vue. which used to edit the developer information.
 
 ## Wednesday, February 23rd,2022 ##
