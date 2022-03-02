@@ -1,9 +1,8 @@
 👋 Hi, I’m @Shiva Ram Kothapally
-##Monday, February 28th ,2022 ##
+## Monday, February 28th ,2022 ##
 
 
-##Friday, February 25th,2022 ##
-
+## Friday, February 25th,2022 ##
 added edit developer page to the vue. which used to edit the developer information.
 
 ## Wednesday, February 23rd,2022 ##
