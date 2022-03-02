@@ -1,13 +1,17 @@
 👋 Hi, I’m @Shiva Ram Kothapally
+## Wednesday, March 2nd, 2022 ##
+self-assessment for pre beta version   
+Attended for pre-recorded interview for Goldman Sachs
+
+
 ## Monday, February 28th ,2022 ##
+Worked to fix the vulnerabilities of sync for backend
+
+
 
 
 ## Friday, February 25th,2022 ##
 added edit developer page to the vue. which used to edit the developer information.
-
-## Wednesday, February 23rd,2022 ##
-
-
 
 
 ## Monday, February 21st,2022 ##
