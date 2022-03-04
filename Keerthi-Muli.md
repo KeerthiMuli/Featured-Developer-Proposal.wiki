@@ -8,6 +8,7 @@ https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 ## Thursday, March 3,2022 ##
 - Worked on chronic expression issue.
 - Worked on Update Api in the backend for CRUD operations.
+- Worked on Api to fetch developers details by Id.
 ## Wednesday, March 2,2022 ##
 - Reworked on chronic expressions
 - Worked on Delete Api in the backend for CRUD operations.
