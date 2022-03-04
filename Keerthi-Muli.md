@@ -5,6 +5,9 @@
 https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
+## Thursday, March 3,2022 ##
+- Worked on chronic expression issue.
+- Worked on Update Api in the backend for CRUD operations.
 ## Wednesday, March 2,2022 ##
 - Reworked on chronic expressions
 - Worked on Delete Api in the backend for CRUD operations.
