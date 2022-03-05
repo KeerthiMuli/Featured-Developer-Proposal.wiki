@@ -1,5 +1,11 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Friday, February 4, 2022
+   - integration testing of crud operation from Heroku and bug fixes 
+
+## Wednesday, February 2, 2022
+   - Worked on testing developer component 
+
 ## Monday, February 28, 2022
    - Codacy setup for backend
    - Adding links to footer of app
