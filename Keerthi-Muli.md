@@ -5,8 +5,11 @@
 https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
+## Wednesday, March 16, 2022 ##
+- Updated the main repo with all the necessary links for GitHub actions and Unit tests for FrontEnd and Backend.
+- Reviewed the tasks assigned for the assigned group.
 ## Monday, March 14, 2022 ##
-Updated team details and screen sketches in proposal
+Updated team details and screen sketches in the main repo.
 ## Friday, March 4, 2022 ##
 - Worked on chronic expression issue.
 - Worked on Updating Important Links in Proposal Repo.
