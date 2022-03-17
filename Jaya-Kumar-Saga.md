@@ -1,14 +1,21 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
-## Friday, February 4, 2022
-   - integration testing of crud operation from Heroku and bug fixes 
 
-## Wednesday, February 2, 2022
+## Friday, March 16, 2022
+   - Testing of Auth0 from UI
+
+## Friday, March 14, 2022
+   - Testing of CRUD operations from UI
+
+## Friday, March 4, 2022
+   - Integration testing of crud operation from Heroku and bug fixes 
+
+## Wednesday, March 2, 2022
    - Worked on testing developer component 
 
 ## Monday, February 28, 2022
    - Codacy setup for backend
-   - Adding links to footer of app
+   - Adding links to the footer of the app
 
 ## Friday, February 25, 2022
    - Fix on auth0 issues in Vue
