@@ -1,10 +1,10 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
 
-## Friday, March 16, 2022
+## Tuesday, March 16, 2022
    - Testing of Auth0 from UI
 
-## Friday, March 14, 2022
+## Monday, March 14, 2022
    - Testing of CRUD operations from UI
 
 ## Friday, March 4, 2022
