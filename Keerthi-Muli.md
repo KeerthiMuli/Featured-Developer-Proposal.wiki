@@ -6,7 +6,7 @@ https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 ## Friday, March 18, 2022 ##
-- Tested chronic expression functionality.
+- Tested the functionality of chronic expressions.
 - Reworked on the division of tasks to be reviewed for the assigned group.
 ## Wednesday, March 16, 2022 ##
 - Updated the main repo with all the necessary links for GitHub actions and Unit tests for FrontEnd and Backend.
