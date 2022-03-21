@@ -5,6 +5,9 @@
 https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
+## Monday, March 21, 2022 ##
+- Worked on generating percentage for code coverage.
+- Worked on unit test cases for rest of the apis in the backend.
 ## Friday, March 18, 2022 ##
 - Tested the functionality of chronic expressions.
 - Reworked on the division of tasks to be reviewed for the assigned group.
