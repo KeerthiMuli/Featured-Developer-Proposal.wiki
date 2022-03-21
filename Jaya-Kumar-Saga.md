@@ -1,7 +1,14 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
 
-## Tuesday, March 16, 2022
+
+## Monday, March 21, 2022
+   - Working on how to improve code coverage.
+
+## Friday, March 18, 2022
+   - Working on how to improve code coverage.
+
+## Wednesday, March 16, 2022
    - Testing of Auth0 from UI
 
 ## Monday, March 14, 2022
