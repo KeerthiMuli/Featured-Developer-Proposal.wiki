@@ -1,4 +1,25 @@
 👋 Hi, I’m @Rasagna Reddy Banda
+# Tuesday 23rd March 2022
+Added links to footer
+
+# Monday 21st March 2022
+Tested functionality of Create developer page
+
+# Friday 18th March 2022
+Started working on changing the color of buttons in the application
+
+# Wednessday 16th March 2022
+Created Workplan to assess the application of group 1 and assigned tasks to the group members for milestone Quality Review Started
+
+# Monday 14th March 2022
+Tested the functionality of Auth0
+
+# Friday 4th March 2022
+Worked on Milestone Release - Beta
+
+# Wednessday 2nd February 2022
+Worked on View all page
+
 # Monday 28th February 2022
 Worked on testing scripts for Home page 
 
