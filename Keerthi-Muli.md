@@ -5,6 +5,8 @@
 https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
+## Wednesday, March 23, 2022 ##
+Worked on user Entity details for Registration, Login and Logout purpose.
 ## Monday, March 21, 2022 ##
 - Worked on generating percentage for code coverage.
 - Worked on unit test cases for rest of the apis in the backend.
