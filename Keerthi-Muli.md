@@ -5,6 +5,8 @@
 https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
+## Friday, March 25, 2022 ##
+Worked on User Register Api.
 ## Thursday, March 24, 2022 ##
 Worked on User Repository and User service classes for Registration, Login and Logout purpose.
 ## Wednesday, March 23, 2022 ##
