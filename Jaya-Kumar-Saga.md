@@ -1,6 +1,13 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Monday, March 28, 2022
+   - Working on how to improve code coverage.
 
+## Friday, March 25, 2022
+   - Working on implementation of Auth0 in .Net
+
+## Wednesday, March 23, 2022
+   - Working on implementation of Auth0 in .Net
 
 ## Monday, March 21, 2022
    - Working on how to improve code coverage.
