@@ -5,6 +5,8 @@
 https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
+## Friday, April 1, 2022 ##
+Worked on final release and swagger documentation for users.
 ## Wednesday, March 30, 2022 ##
 Worked on User Logout Api.
 ## Monday, March 28, 2022 ##
