@@ -41,8 +41,16 @@ This App mainly focus to provide information about the developers in the GDP cla
 ![View All Page](https://github.com/KeerthiMuli/Featured-Developer-Proposal/blob/main/images/DevelopersList.png?raw=true)
 
 ## Important Links:
-### Link to Issue tracker
-[Issue Tracker](https://github.com/KeerthiMuli/Featured-Developer-Proposal/milestones)
+### [Link to Issue Tracker](https://github.com/KeerthiMuli/Featured-Developer-Proposal/milestones)
 
-### Link to Project Board
-[Project Board](https://github.com/KeerthiMuli/Featured-Developer-Proposal/projects/1)
+### [Link to Project Board](https://github.com/KeerthiMuli/Featured-Developer-Proposal/projects/1)
+### [Link to Backend Deployed Version](https://featured-developers-threeb.herokuapp.com/developers/getall)
+### [Link to Frontend Deployed Version](https://featureddeveloper.herokuapp.com/#/home)
+### [Link to Frontend Repo](https://github.com/sagajayakumar/FeaturedDeveloperVue)
+### [Link to Backend Repo](https://github.com/KeerthiMuli/Featured-Developer-ThreeB-backend)
+### [Link to Code Coverage](https://sagajayakumar.github.io/featured_developer_code_coverage/)
+### [Link to JavaDoc](https://sagajayakumar.github.io/featured_developer_javadoc/com/nwmsufeatureddevelopersthreeb/featureddevelopersthreeb/package-summary.html)
+### [Link to Swagger](https://featured-developers-threeb.herokuapp.com/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config)
+### [Link to GitHub Actions](https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/blob/main/.github/workflows/maven.yml)
+### [Link to FrontEnd UnitTests](https://github.com/sagajayakumar/FeaturedDeveloperVue/tree/master/tests/unit/components)
+### [Link to BackEnd UnitTests](https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/tree/main/src/test/java/com/nwmsufeatureddevelopersthreeb/featureddevelopersthreeb)
