@@ -1,5 +1,8 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Friday, April 01, 2022
+   - Working on implementation of Auth0 in .Net
+
 ## Wednesday, March 30, 2022
    - Working on the implementation of Auth0 in .Net
 
