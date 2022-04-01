@@ -1,3 +1,6 @@
+## APP Focus
+This App mainly focus to provide information about the developers in the GDP class.
+## About Stack
 <ol>
 <li> We intend to use Java as the backend language with SpringBoot as Framework, as it facilitates the development of rapid app solutions.</li>
 <li> Heroku as backend free app host, as it enables to host our code in various languages relatively easily.</li>
@@ -7,10 +10,44 @@
 <ol>
 
 ## Team Members
- [Keerthi Muli](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Keerthi-Muli)
+ [Keerthi Muli](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Keerthi-Muli) : Backend Developer
 
- [Rasagna Reddy Banda](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Rasagna-Reddy-Banda)
+ [Rasagna Reddy Banda](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Rasagna-Reddy-Banda): Frontend Developer
 
- [Jaya Kumar Saga](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Jaya-Kumar-Saga)
+ [Jaya Kumar Saga](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Jaya-Kumar-Saga): Full stack Developer
 
- [Shivaram Kothapally](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Shiva-Ram-Kothapally)
+ [Shivaram Kothapally](https://github.com/KeerthiMuli/Featured-Developer-Proposal/wiki/Shiva-Ram-Kothapally): Quality Analyst
+
+
+
+
+## Link to Issue tracker
+[Issue Tracker](https://github.com/KeerthiMuli/Featured-Developer-Proposal/milestones)
+
+## Link to Project Board
+[Project Board](https://github.com/KeerthiMuli/Featured-Developer-Proposal/projects/1)
+
+## Technology Stack
+<ol>
+  <li> Backend language + framework: Java/SpringBoot </li>
+  <li> Backend free app host : Heroku </li>
+  <li> Data host + type: Hero
+## Technology Stack
+<ol>
+  <li> Backend language + framework: Java/SpringBoot </li>
+  <li> Backend free app host : Heroku </li>
+  <li> Data host + type: Heroku PostgresSQL </li>
+  <li> Front-end page plan : Vue </li>
+  <li> Front-end responsive design: Bootstrap and Flex </li>
+  </ol>
+ 
+## MockUp Screens
+
+### Welcome Page
+![Welcome Page](https://github.com/KeerthiMuli/Featured-Developer-Proposal/blob/main/images/Homepage.png?raw=true)
+
+### Login Page
+![Login page](https://github.com/KeerthiMuli/Featured-Developer-Proposal/blob/main/images/Aut0Login.PNG?raw=true)
+
+### View All Page
+![View All Page](https://github.com/KeerthiMuli/Featured-Developer-Proposal/blob/main/images/DevelopersList.png?raw=true)
