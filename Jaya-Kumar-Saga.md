@@ -1,5 +1,14 @@
 👋 Hi, I’m @Jaya Kumar Saga
 
+## Friday, April 08, 2022
+   - Creating PPT for demo and working on documentation
+
+## Wednesday, April 06, 2022
+   - Creating PPT for demo and working on documentation
+
+## Monday, April 04, 2022
+   - Creating PPT for demo and working on documentation
+
 ## Friday, April 01, 2022
    - Working on implementation of Auth0 in .Net
 
