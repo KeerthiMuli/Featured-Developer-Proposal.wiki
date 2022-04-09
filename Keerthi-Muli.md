@@ -6,7 +6,7 @@ https://github.com/KeerthiMuli/Featured-Developer-ThreeB-Backend/commits/main
 
 https://github.com/KeerthiMuli/Featured-Developer-Proposal/commits/main
 ## Friday, April 8, 2022 ##
-Worked on peer reviews for the tasks listed under name for review.
+Worked on peer reviews for the tasks listed under my name for review.
 ## Wednesday, April 6, 2022 ##
 - Worked on Final Approval documentation.
 - Worked peer review documentation
