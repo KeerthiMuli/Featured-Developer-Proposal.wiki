@@ -1,4 +1,41 @@
 👋 Hi, I’m @Shiva Ram Kothapally
+
+## Friday, April 08, 2022
+   Worked on peer reviews for the tasks listed under my name for review
+
+## Wednesday, April 06, 2022
+   Worked on Final Approval documentation.
+  Worked peer review documentation.
+
+## Monday, April 04, 2022
+   - Creating PPT for demo and working on documentation.
+
+## Friday, April 01, 2022
+   checked for the UI and buttons working for the user for the final release.
+
+## Monday, March 28, 2022
+   - Working on how to improve code coverage.
+
+## Friday, March 25, 2022
+  Tested the create developer page once again
+
+## Wednesday, March 23, 2022
+ learned about code coverage and swagger how it works since I work on ui 
+
+## Monday, March 21, 2022
+  Tested functionality of Create developer page
+
+## Friday, March 18, 2022
+ checking all the buttons for the functionality
+
+## Wednesday, March 16, 2022
+Created Workplan to assess the application of group 1 and assigned tasks to the group members for milestone Quality Review Started
+
+
+
+## Monday, March 14, 2022
+   - tested the functionality of Auth0
+
 ## Wednesday, March 2nd, 2022 ##
 self-assessment for pre beta version   
 Attended for pre-recorded interview for Goldman Sachs
@@ -25,7 +62,7 @@ participated in peer reviews and got to know about sonar about information how i
 
 ## Wednesday, February 16th,2022 ##
  started working on the Edit developer functionality.
- and also started to work static security tools for the milestone
+ and also started to work on static security tools for the milestone
 
 
 ## Friday, February 11th, 2022 ##
