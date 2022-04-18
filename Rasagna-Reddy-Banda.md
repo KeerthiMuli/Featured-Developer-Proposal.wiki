@@ -1,6 +1,27 @@
 👋 Hi, I’m @Rasagna Reddy Banda
-# Tuesday 23rd March 2022
-Added links to footer
+# Friday 8th April 2022
+Worked on Quality Reviews
+
+# Wednessday 6th April 2022
+Worked on PPT with Jaya Kumar
+
+# Monday 4th April 2022
+Worked on reviewing the application for final demo
+
+# Friday 1st April 2022
+Tried to find out how to get the footer in two lines
+
+# Wednessday 30th March 2022
+Researched adjusting the login button in the header
+
+# Monday 28th March 2022
+Worked on adjusting developer cards in second page
+
+# Friday 25th March 2022
+Worked on getting API links for the Second page
+
+# Wednessday 23rd March 2022
+Added links to the footer
 
 # Monday 21st March 2022
 Tested functionality of Create developer page
